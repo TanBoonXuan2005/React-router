@@ -1,0 +1,7 @@
+@import 'tailwindcss';
+
+/* Change the theme color */
+/* stylelint-disable-next-line unknownAtRules */
+@theme {
+  --color-primary: oklch(38% 0.189 293.745);
+}
